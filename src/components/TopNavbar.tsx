@@ -1,4 +1,4 @@
-import { Menu, X, FileDown, Mail } from 'lucide-react'
+import { Menu, X, Mail } from 'lucide-react'
 import type { PageTab } from '../types'
 import { ThemeToggle } from './ThemeToggle'
 
@@ -56,15 +56,6 @@ export function TopNavbar({
 
         <ThemeToggle />
 
-        <a
-          href="/Daksh-Sawhney-Resume.pdf"
-          target="_blank"
-          rel="noreferrer"
-          className="hidden sm:flex items-center gap-2 h-11 bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 font-semibold text-sm px-4 rounded-xl transition-colors"
-        >
-          <FileDown className="w-4 h-4 text-emerald-600" />
-          <span>Résumé</span>
-        </a>
 
         <button
           onClick={() => onNavigate('contact')}

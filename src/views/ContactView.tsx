@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { Award, CheckCircle2, Copy, ExternalLink, FileDown, Mail, MapPin, Phone, Send } from 'lucide-react'
+import { Award, CheckCircle2, Copy, ExternalLink, Mail, MapPin, Phone, Send } from 'lucide-react'
 import { otherPursuits, profile } from '../data/resume'
 import { PageBanner } from '../components/ui'
 
@@ -118,15 +118,6 @@ export function ContactView() {
                     <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                   </a>
                 )}
-                <a
-                  href="/Daksh-Sawhney-Resume.pdf"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-xs font-mono text-slate-700 hover:text-slate-900 border border-slate-200/60 transition-colors"
-                >
-                  <span>Résumé (PDF)</span>
-                  <FileDown className="w-3.5 h-3.5 text-slate-400" />
-                </a>
               </div>
             </div>
           </div>

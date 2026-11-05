@@ -116,7 +116,6 @@ export const education: Education[] = [
     level: 'Cambridge A Level, Grade 12',
     subjects: [
       { name: 'Further Mathematics', qualification: 'A Level' },
-      { name: 'Mathematics', qualification: 'A Level' },
       { name: 'Chemistry', qualification: 'A Level' },
       { name: 'Physics', qualification: 'A Level' },
       { name: 'Computer Science', qualification: 'A Level' },
@@ -330,6 +329,7 @@ export const projects: ProjectT[] = [
       { label: 'Seniors trained, 20+ elderly homes', value: '1,000+' },
       { label: 'Fraud averted (est.)', value: '~$6K' },
       { label: 'Press — 1.5M readership', value: 'Outlook India' },
+      { label: 'Patent', value: 'Published' },
     ],
     links: [
       { label: 'Outlook article', href: 'https://www.outlookindia.com/xhub/featured-insights/teen-developer-daksh-sawhney-builds-scamslayer-fraud-detection-app-protecting-1000-senior-citizens-from-digital-scams', thumb: '/media/scam-slayer/outlook-feature.jpg' },

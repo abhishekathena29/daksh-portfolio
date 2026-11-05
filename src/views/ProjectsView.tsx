@@ -131,7 +131,7 @@ function ProjectCard({
             </p>
           )}
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-x-6 gap-y-3 border-y border-slate-100 py-4">
+          <div className={`grid grid-cols-1 ${project.highlights.length === 4 ? 'sm:grid-cols-2 xl:grid-cols-4' : 'sm:grid-cols-3'} gap-x-6 gap-y-3 border-y border-slate-100 py-4`}>
             {project.highlights.map((h) => (
               <div key={h.label}>
                 <p className="text-lg sm:text-xl font-bold font-display text-slate-900 leading-tight num">{h.value}</p>

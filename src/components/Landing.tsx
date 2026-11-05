@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowDown, FileDown, Mail, MapPin } from 'lucide-react'
+import { ArrowDown, Mail, MapPin } from 'lucide-react'
 import type { PageTab } from '../types'
 import { profile, quickFacts } from '../data/resume'
 import { ThemeToggle } from './ThemeToggle'
@@ -32,14 +32,6 @@ export function Landing({ onNavigate }: { onNavigate: (tab: PageTab) => void }) 
                 {l.label}
               </button>
             ))}
-            <a
-              href="/Daksh-Sawhney-Resume.pdf"
-              target="_blank"
-              rel="noreferrer"
-              className="hidden sm:flex items-center gap-2 h-11 px-4 rounded-xl border border-slate-200 bg-white text-slate-800 hover:bg-slate-50 transition-colors"
-            >
-              <FileDown className="w-4 h-4 text-emerald-600" /> Résumé
-            </a>
             <button
               onClick={() => onNavigate('contact')}
               className="flex items-center gap-2 h-11 px-5 rounded-xl bg-slate-900 text-white hover:bg-slate-800 transition-colors cursor-pointer"
@@ -68,15 +60,6 @@ export function Landing({ onNavigate }: { onNavigate: (tab: PageTab) => void }) 
                 View dashboard
                 <ArrowDown className="w-4 h-4" />
               </button>
-              <a
-                href="/Daksh-Sawhney-Resume.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 font-medium px-6 py-3 rounded-xl text-base flex items-center gap-2 transition-colors"
-              >
-                <FileDown className="w-4 h-4 text-emerald-600" />
-                Résumé
-              </a>
             </div>
           </div>
 
