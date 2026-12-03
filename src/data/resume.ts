@@ -57,11 +57,11 @@ export type Metric = {
 }
 
 export const dashboardMetrics: Metric[] = [
-  { symbol: 'REACH', label: 'People reached', value: 11300, suffix: '+', note: 'Persifolio 10,000+ · Scam Slayer 1,000+ · Polaris 300+', section: 'projects' },
+  { symbol: 'REACH', label: 'People reached', value: 12000, suffix: '+', note: 'Persifolio 10,000+ · Scam Slayer 1,000+ · Polaris 1,000+', section: 'projects' },
   { symbol: 'TREES', label: 'Trees planted', value: 100000, suffix: '+', note: '6 Bangalore sites · ₹5 lakh (~$6K) raised from corporate sponsors', section: 'projects' },
   { symbol: 'FUND', label: 'Funding raised', value: 50000, prefix: '$', note: 'Persifolio pre-seed · Peacock Ventures', section: 'projects' },
   { symbol: 'SELF', label: 'Self-invested', value: 25000, prefix: '$', note: 'Earned from stock trading', section: 'passions' },
-  { symbol: 'PAPERS', label: 'Research papers', value: 3, note: '2 published · 1 under review', section: 'research' },
+  { symbol: 'PAPERS', label: 'Research papers', value: 4, note: '2 published · 2 under review', section: 'research' },
   { symbol: 'IP', label: 'Patents published', value: 2, note: 'Persifolio · Scam Slayer', section: 'projects' },
 ]
 
@@ -74,7 +74,7 @@ export const tickerTape: { symbol: string; value: string; note: string }[] = [
   { symbol: 'HHUS', value: '1 of 2', note: 'high-school teams, HackHarvard USA' },
   { symbol: 'CREST', value: 'GOLD', note: 'British Science Assoc.' },
   { symbol: 'SCAM', value: '1,000+', note: 'seniors trained, 20+ homes' },
-  { symbol: 'PLRS', value: '300+', note: 'students enrolled on Polaris' },
+  { symbol: 'PLRS', value: '1,000+', note: 'students enrolled on Polaris' },
   { symbol: 'IGCSE', value: '8 A*', note: 'Cambridge' },
   { symbol: 'IP', value: '2', note: 'patents published' },
   { symbol: 'δ', value: '4.669', note: 'Feigenbaum constant' },
@@ -169,6 +169,8 @@ export type Research = {
   // The one picture shown for this project in the Research section
   cover?: Photo
   coverFit?: 'cover' | 'contain'
+  // Drawn illustration shown when there are no photos ('upi' by default)
+  figure?: 'upi' | 'zigzag'
   // The research paper itself; omitted while the manuscript is under review
   paper?: LinkRef
   certificate?: LinkRef
@@ -183,7 +185,7 @@ export const research: Research[] = [
     mentor: 'Dr. Kaushal Verma, Dean of Mathematics, Indian Institute of Science',
     summary:
       'Selected as 1 of 30 students nationally (~2% acceptance) for the MIT RSI-model programme, with a 100% scholarship. Engineered a bifurcation-diagram simulator analysing how discrete-time nonlinear equations transition into chaos, and devised a structural coefficient (ξ) that predicts bifurcation-diagram patterns from an equation\'s form — classifying equations as smooth unimodal, smooth multimodal or piecewise linear.',
-    status: 'Paper under review at JEI',
+    status: 'Manuscript under review in Current Science (est. 1932)',
     statusTone: 'review',
     abstract:
       'Introduces a structural classification coefficient ξ. Using a custom digital bifurcation-diagram simulator (1,000 settling iterations followed by 500 recorded steps per parameter value), the study tracks the chaotic behaviour of multiple nonlinear equations over continuous parameter ranges.',
@@ -234,6 +236,22 @@ export const research: Research[] = [
     cover: { src: '/media/research/ccir-cambridge-future-scholar.jpg', caption: 'Cambridge Future Scholar — Machine Learning & NLP, under Dr Weiwei Sun' },
     paper: { label: 'Read the paper (PDF)', href: '/docs/ojss-code-mixed-pos-tagging.pdf' },
     certificate: { label: 'CCIR certificate', href: '/docs/ccir-cambridge-future-scholar.pdf' },
+  },
+  {
+    title: 'Evaluation of Grid 051: A Mathematical Model for Intraday Trading in Indian Equities',
+    org: 'Independent research — quantitative finance',
+    period: '2026',
+    summary:
+      'Developed Grid 051, a ZigZag-inspired quantitative trading model using volatility-adjusted swing detection. Backtested 28,593 trades (2020–26) across 7 sectors; 18,403 wins (64.36% gross). Derived a probabilistic barrier-hit model; benchmarked against 3 strategies. Generated $30,000 in live trading profits using the model under parental supervision.',
+    status: 'Paper under review at JHSS (Journal of High School Science)',
+    statusTone: 'review',
+    metrics: [
+      { label: 'Trades backtested (2020–26)', value: '28,593' },
+      { label: 'Winning trades', value: '18,403' },
+      { label: 'Gross win rate', value: '64.36%' },
+    ],
+    figure: 'zigzag',
+    paper: { label: 'Read the paper (PDF)', href: 'https://drive.google.com/file/d/1AZ4jnktl5UXa0kbwCRKpQvjRe-YpLs-b/view?usp=sharing' },
   },
   {
     title:
@@ -355,12 +373,12 @@ export const projects: ProjectT[] = [
     url: 'https://polarisai.in/',
     description: [
       'Co-built with a team of 4, Polaris is a free AI career coach that learns from professionals who already hold the user\'s dream job — scanning trusted sources such as LinkedIn — and benchmarks the user\'s CV against real hires.',
-      'Built an engine that turns CVs and hiring data into 16-week roadmaps, tailoring daily prep to each user\'s goal. Users have completed 1,800+ gap tasks so far.',
-      'Enrolled 300+ students via 15+ workshops at 3+ partner organisations. Won 1st Place at HackHarvard India, then represented India at HackHarvard, an undergraduate hackathon at Harvard University, USA.',
+      'Coded an engine that benchmarks a resume against LinkedIn profiles and hiring data for a target role, then converts each skill gap into a personalized 16-week roadmap.',
+      'Enrolled 1,000+ students across 15+ workshops with 3+ partners; they completed 1,800+ roadmap tasks. Won 1st Place at HackHarvard India, then represented India at HackHarvard, an undergraduate hackathon at Harvard University, USA.',
     ],
     highlights: [
-      { label: 'Students enrolled, 15+ workshops', value: '300+' },
-      { label: 'Gap tasks completed', value: '1,800+' },
+      { label: 'Students enrolled, 15+ workshops', value: '1,000+' },
+      { label: 'Roadmap tasks completed', value: '1,800+' },
       { label: 'HackHarvard India', value: '1st Place' },
     ],
     images: [
@@ -948,4 +966,5 @@ export const milestones: Milestone[] = [
   { date: '2026-07', year: '2026', label: 'Hinglish POS-tagging paper published in the Oxford Journal of Student Scholarship', category: 'research' },
   { date: '2026-10', year: '2026', label: 'Scam Slayer patent published in the Indian Patent Journal', category: 'build' },
   { date: '2026-10', year: '2026', label: 'HackHarvard Undergraduate Hackathon: Macrospective', category: 'build' },
+  { date: '2026-11', year: '2026', label: 'Grid 051 quantitative-trading paper submitted to the Journal of High School Science', category: 'research' },
 ]

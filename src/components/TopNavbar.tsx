@@ -4,7 +4,7 @@ import { ThemeToggle } from './ThemeToggle'
 
 const TAB_TITLES: Record<PageTab, { title: string; subtitle: string }> = {
   home: { title: 'Daksh Sawhney', subtitle: 'Computational mathematics & quantitative finance' },
-  research: { title: 'Research', subtitle: 'Nonlinear dynamics, NLP & digital-payments economics' },
+  research: { title: 'Research', subtitle: 'Nonlinear dynamics, NLP, quant trading & digital payments' },
   projects: { title: 'Projects', subtitle: 'Ventures, products & community impact' },
   education: { title: 'Education & Grades', subtitle: 'Cambridge A Level, AS Level & IGCSE' },
   courses: { title: 'Certified Coursework', subtitle: 'University courses & certifications' },

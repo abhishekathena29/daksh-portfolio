@@ -18,7 +18,7 @@ export function ResearchView({ onOpen }: { onOpen: OpenEvidence }) {
         icon={FlaskConical}
         eyebrow="APPLIED MATHEMATICS & COMPUTATIONAL RESEARCH"
         title="Research"
-        description="Three papers across nonlinear dynamics, natural-language processing and the economics of digital payments."
+        description="Four papers across nonlinear dynamics, natural-language processing, quantitative trading and the economics of digital payments."
       />
 
       <div className="space-y-8">
@@ -47,6 +47,8 @@ function ResearchCard({ r, reverse, onOpen }: { r: Research; reverse: boolean; o
             loading="lazy"
             className={`absolute inset-0 w-full h-full ${r.coverFit === 'contain' ? 'object-contain bg-slate-100 p-4' : 'object-cover'}`}
           />
+        ) : r.figure === 'zigzag' ? (
+          <ZigzagFigure />
         ) : (
           <UpiFigure />
         )}
@@ -119,6 +121,31 @@ function UpiFigure() {
       <div className="flex gap-4 text-xs font-mono text-slate-300">
         <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-sm bg-emerald-400" />UPI</span>
         <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-sm bg-slate-600" />Cash</span>
+      </div>
+    </div>
+  )
+}
+
+// Illustration for the Grid 051 paper: a price path with ZigZag swing points.
+function ZigzagFigure() {
+  const price = [70, 62, 66, 48, 55, 40, 58, 52, 74, 66, 82, 60, 68, 50, 64, 88, 78, 96]
+  const swings = [0, 5, 10, 13, 17]
+  const x = (i: number) => 8 + i * (234 / (price.length - 1))
+  const y = (v: number) => 140 - v * 1.3
+  const path = (idx: number[]) => idx.map((i, k) => `${k ? 'L' : 'M'}${x(i)},${y(price[i])}`).join(' ')
+  return (
+    <div className="w-full h-full chart-grid flex flex-col justify-center gap-4 p-8" role="img" aria-label="Illustration: price swings detected by a ZigZag-style model">
+      <span className="text-xs font-mono text-slate-400 uppercase tracking-wider">Swing detection · illustrative</span>
+      <svg viewBox="0 0 250 140" className="w-full max-w-sm">
+        <path d={path(price.map((_, i) => i))} fill="none" stroke="#475569" strokeWidth={1.5} />
+        <path d={path(swings)} fill="none" stroke="#34d399" strokeWidth={2.5} strokeLinejoin="round" />
+        {swings.map((i) => (
+          <circle key={i} cx={x(i)} cy={y(price[i])} r={3.5} fill="#34d399" />
+        ))}
+      </svg>
+      <div className="flex gap-4 text-xs font-mono text-slate-300">
+        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-sm bg-emerald-400" />Swings</span>
+        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-sm bg-slate-600" />Price</span>
       </div>
     </div>
   )
