@@ -315,7 +315,7 @@ export const projects: ProjectT[] = [
     highlights: [
       { label: 'Users reached', value: '10,000+' },
       { label: 'Patent', value: 'Published' },
-      { label: 'Pre-seed + self-funded from trading profit', value: '$50,000 + $25,000' },
+      { label: 'Pre-seed + self-funded from trading profit', value: '$50,000 + $30,000' },
     ],
     links: [
       { label: "Letter of recommendation — St. Jerome's PU College", href: '/docs/persifolio-recommendation-letter.pdf' },
@@ -842,7 +842,7 @@ export const clubsAndMun: { name: string; detail: string; date: string; links?: 
   },
   {
     name: 'School Basketball Team — Point Guard',
-    detail: 'Runs the offence as point guard for Inventure Academy; runners-up at the Head Start Friendship Games 2023/24.',
+    detail: 'I run the offence as point guard for Inventure Academy; we were runners-up at the Head Start Friendship Games 2023/24.',
     date: '2023 – 2026',
     links: [{ label: 'Certificate', href: 'https://drive.google.com/file/d/17tPqfPu16oCzfK4FQo3EspXqVnmQB-G2/view?usp=sharing' }],
   },
@@ -876,19 +876,19 @@ export const otherPursuits = [
   { title: 'Hiked to Gomukh, Himalayas (14,000 ft)', type: 'Hiking', date: '2023' },
 ]
 
-// Stock trading — Daksh's main hobby. Extend `points` / `stats` with the details
-// from his activity list (markets, holding period, strategy, results).
+// Stock trading — my main hobby. Extend `points` / `stats` with the details
+// from my activity list (markets, holding period, strategy, results).
 export const trading = {
   title: 'Stock Trading',
   since: '2024 – present',
   summary:
     "When I'm not building or researching, I'm usually trading on the stock exchange. It's where the maths stops being abstract: every position is a small model of risk, reward and probability, tested against a market that doesn't care about my assumptions.",
   points: [
-    'Trades Indian equities using technical analysis — candlestick patterns, support and resistance, moving averages, RSI and MACD.',
+    'I trade Indian equities using technical analysis — candlestick patterns, support and resistance, moving averages, RSI and MACD.',
     'Certified in the Technical Analysis Trading Course (Hexaurum Learning, 2024).',
     'Won the HDFC Credelia Portfolio Strategy Challenge by designing a client stock portfolio and pitching it to judges.',
-    'Self-funded the Persifolio app with his own stock-trading earnings.',
-    'Reinvested $25,000 of trading earnings into his own ventures.',
+    'Self-funded the Persifolio app with my own stock-trading earnings.',
+    'Reinvested $30,000 of my trading earnings into my own ventures.',
     'Feeds directly into Persifolio, whose market simulator lets first-time investors practise the same skills risk-free.',
   ],
   tools: ['Candlesticks', 'Support / resistance', 'Moving averages', 'RSI', 'MACD'],

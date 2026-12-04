@@ -125,7 +125,7 @@ export function ContactView() {
 
         <div className="lg:col-span-7">
           <div className="bg-white rounded-3xl border border-slate-200/80 p-7 sm:p-8 shadow-xs">
-            <h2 className="text-lg font-bold font-display text-slate-900 mb-2">Send a Message to Daksh</h2>
+            <h2 className="text-lg font-bold font-display text-slate-900 mb-2">Send Me a Message</h2>
             <p className="text-xs text-slate-500 mb-6">Drafts an email in your mail app, addressed to {profile.email}.</p>
 
             {sent ? (
