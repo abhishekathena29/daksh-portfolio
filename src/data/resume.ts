@@ -60,7 +60,7 @@ export const dashboardMetrics: Metric[] = [
   { symbol: 'REACH', label: 'People reached', value: 12000, suffix: '+', note: 'Persifolio 10,000+ · Scam Slayer 1,000+ · Polaris 1,000+', section: 'projects' },
   { symbol: 'TREES', label: 'Trees planted', value: 100000, suffix: '+', note: '6 Bangalore sites · ₹5 lakh (~$6K) raised from corporate sponsors', section: 'projects' },
   { symbol: 'FUND', label: 'Funding raised', value: 50000, prefix: '$', note: 'Persifolio pre-seed · Peacock Ventures', section: 'projects' },
-  { symbol: 'SELF', label: 'Self-invested', value: 25000, prefix: '$', note: 'Earned from stock trading', section: 'passions' },
+  { symbol: 'SELF', label: 'Self-invested', value: 30000, prefix: '$', note: 'Earned from stock trading', section: 'passions' },
   { symbol: 'PAPERS', label: 'Research papers', value: 4, note: '2 published · 2 under review', section: 'research' },
   { symbol: 'IP', label: 'Patents published', value: 2, note: 'Persifolio · Scam Slayer', section: 'projects' },
 ]

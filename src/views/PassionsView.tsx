@@ -191,7 +191,7 @@ function Trading({ onOpen }: { onOpen: OpenEvidence }) {
           </figure>
           <div className="grid grid-cols-2 gap-4 border-t border-slate-100 pt-4">
             <div>
-              <p className="text-2xl font-bold font-display text-emerald-700 num">$25,000</p>
+              <p className="text-2xl font-bold font-display text-emerald-700 num">$30,000</p>
               <p className="text-sm text-slate-500">Trading earnings self-invested</p>
             </div>
             <div>
